@@ -1,0 +1,43 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap');
+
+body{
+    margin: 0;
+    font-family: "Manrope";
+}
+
+
+.maincont{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.basura{
+    height: 40vh;
+    width: 20vw;
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    color: white;
+
+}
+
+.num{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.em{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span{
+    font-weight: bold;
+}

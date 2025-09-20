@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap');
+
+
+body{
+    margin: 0;
+    font-family: "Manrope";
+}
+
+p{
+    margin-top: 0;
+}
+.main{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: white;
+}
+.cont{
+    background-color: #524f4f;
+    width: 50vw;
+    border-radius: 20px;
+}
+
+.prj{
+    margin-left: 5rem;
+    margin-right: 5rem;
+    display: flex;
+    gap: 20px;
+}
+
+.titlep{
+    font-size: 30px;
+    margin-top: 18px;
+    margin-bottom: 0px;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.yama{
+    margin: 0px;
+    font-weight: 100px;
+}
+span{
+    font-weight: bold;
+}
+.desc{
+    margin-left: 20px;
+
+}
+
+a{
+    color: inherit;
+    font-size: medium;
+    text-decoration: none, underline;
+}
